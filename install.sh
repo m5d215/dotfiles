@@ -26,6 +26,7 @@ create_link() {
     ln -fsnv "$ROOT/src/$_src" "$HOME/$_dest"
 }
 
+create_link .config/direnv
 create_link .config/git
 create_link .config/zabrze
 create_link .zsh/functions
