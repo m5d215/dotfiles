@@ -31,6 +31,11 @@ if [ -d /opt/homebrew ]; then
     export HOMEBREW_NO_AUTO_UPDATE=1
 fi
 
+# Nix (after Homebrew to take precedence over it)
+if [ -d ~/.nix-profile/bin ]; then
+    export PATH=~/.nix-profile/bin:$PATH
+fi
+
 # direnv
 if (( $+commands[direnv] )); then
     export DIRENV_LOG_FORMAT=
