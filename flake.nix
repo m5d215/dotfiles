@@ -37,6 +37,28 @@
             url = "file+https://raw.githubusercontent.com/docker/cli/4893a5d5e30ff0c71ac26e0847f716959df146b4/contrib/completion/zsh/_docker";
             flake = false;
         };
+
+        # My own tools. To update one, change its tag here.
+        claude-history = {
+            url = "github:m5d215/claude-history/v0.1.3";
+            flake = false;
+        };
+        claude-statusline = {
+            url = "github:m5d215/claude-statusline/v0.8.0";
+            flake = false;
+        };
+        git-foreach = {
+            url = "github:m5d215/git-foreach/v0.4.0";
+            flake = false;
+        };
+        jq-jit = {
+            url = "github:m5d215/jq-jit/v1.11.0";
+            flake = false;
+        };
+        markdown-browser = {
+            url = "github:m5d215/markdown-browser/v0.4.0";
+            flake = false;
+        };
     };
 
     outputs =
@@ -75,6 +97,11 @@
             homeModules.default = {
                 imports = [ ./nix/modules ];
                 _module.args.dotfilesInputs = inputs;
+            };
+
+            packages.aarch64-darwin = import ./nix/pkgs {
+                pkgs = nixpkgs.legacyPackages.aarch64-darwin;
+                inherit inputs;
             };
 
             # Every hosts/<name>.nix becomes homeConfigurations.<name>.

@@ -1,5 +1,6 @@
 { pkgs, dotfilesInputs, ... }:
 let
+    own = import ../pkgs { inherit pkgs; inputs = dotfilesInputs; };
     unstable = dotfilesInputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 in
 {
@@ -41,5 +42,11 @@ in
         unstable.mise
         unstable.pnpm
         unstable.uv
+
+        own.claude-history
+        own.claude-statusline
+        own.git-foreach
+        own.jq-jit
+        own.markdown-browser
     ];
 }

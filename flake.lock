@@ -1,5 +1,39 @@
 {
   "nodes": {
+    "claude-history": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1779848802,
+        "narHash": "sha256-mrum+CDDZ0zRcpNqb58WdwiiRyU1aeQSrH3hWvBOIdY=",
+        "owner": "m5d215",
+        "repo": "claude-history",
+        "rev": "c281535b17229236353ae81ef5444bea497df1d8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "ref": "v0.1.3",
+        "repo": "claude-history",
+        "type": "github"
+      }
+    },
+    "claude-statusline": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1786615101,
+        "narHash": "sha256-3WJ26WZ0aocTAy1qACK2MRqCzFji0K6njNGQEV8GGuE=",
+        "owner": "m5d215",
+        "repo": "claude-statusline",
+        "rev": "a131ac4e21b7fb6de2b1c023c0fe50f37536f647",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "ref": "v0.8.0",
+        "repo": "claude-statusline",
+        "type": "github"
+      }
+    },
     "docker-completion": {
       "flake": false,
       "locked": {
@@ -28,6 +62,23 @@
         "type": "github"
       }
     },
+    "git-foreach": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1780830459,
+        "narHash": "sha256-EcR+3/uZtjx3096n/xFGcq0qaJxboq63tjuXIKZ01YI=",
+        "owner": "m5d215",
+        "repo": "git-foreach",
+        "rev": "f662b31c4411a97526de0350881e59c49e7d37d7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "ref": "v0.4.0",
+        "repo": "git-foreach",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -46,6 +97,40 @@
         "owner": "nix-community",
         "ref": "release-26.11",
         "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "jq-jit": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784840235,
+        "narHash": "sha256-K59bUWTrgRX09XFqrV3rHA9tBQ+CMVErG1s7ZMtrhsc=",
+        "owner": "m5d215",
+        "repo": "jq-jit",
+        "rev": "c4c173abe1c8d613b36fa4fd5b7b1bde741edf0a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "ref": "v1.11.0",
+        "repo": "jq-jit",
+        "type": "github"
+      }
+    },
+    "markdown-browser": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778664214,
+        "narHash": "sha256-O3v3G+KbRegFnWmcx4DoI6X+CbrU41wZyMzJGvRlcH0=",
+        "owner": "m5d215",
+        "repo": "markdown-browser",
+        "rev": "d2e20bd7b7a933d8ae4cfebe7b1d6862e70f04b2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "ref": "v0.4.0",
+        "repo": "markdown-browser",
         "type": "github"
       }
     },
@@ -83,9 +168,14 @@
     },
     "root": {
       "inputs": {
+        "claude-history": "claude-history",
+        "claude-statusline": "claude-statusline",
         "docker-completion": "docker-completion",
         "f-sy-h": "f-sy-h",
+        "git-foreach": "git-foreach",
         "home-manager": "home-manager",
+        "jq-jit": "jq-jit",
+        "markdown-browser": "markdown-browser",
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "tmux-man": "tmux-man",
