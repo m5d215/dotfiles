@@ -1,0 +1,9 @@
+font-family = FiraCode Nerd Font
+font-family = UDEV Gothic
+font-size = 12
+#background-opacity = 0.95
+clipboard-read = allow
+clipboard-write = allow
+#macos-titlebar-style = tabs
+macos-titlebar-style = hidden
+window-padding-y = 8,0

@@ -15,7 +15,9 @@ in
 
     config.home.file = lib.genAttrs [
         ".config/direnv"
+        ".config/ghostty"
         ".config/git"
+        ".config/markdown-browser"
         ".config/zabrze"
         ".zsh/functions"
         ".zsh/.zshenv"
