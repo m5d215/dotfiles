@@ -1,0 +1,131 @@
+{
+  "nodes": {
+    "docker-completion": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-+nUPEuLZCbpfdIk6jgJX/rZkZmDf/kdbiOet8BK9hW8=",
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/docker/cli/4893a5d5e30ff0c71ac26e0847f716959df146b4/contrib/completion/zsh/_docker"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://raw.githubusercontent.com/docker/cli/4893a5d5e30ff0c71ac26e0847f716959df146b4/contrib/completion/zsh/_docker"
+      }
+    },
+    "f-sy-h": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1752868581,
+        "narHash": "sha256-rcbJM5TXMODxo6bpmTPM0LRHn4E/aOpXY72n2srSWfs=",
+        "owner": "z-shell",
+        "repo": "F-Sy-H",
+        "rev": "f5af74afe220ea139a32506a57711cf085ca49ff",
+        "type": "github"
+      },
+      "original": {
+        "owner": "z-shell",
+        "repo": "F-Sy-H",
+        "type": "github"
+      }
+    },
+    "home-manager": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798557078,
+        "narHash": "sha256-XPuF1O8pJPhSQf6oWBFROy2AvwzpNk4UUcANKglFFGI=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "aa0a6b14241f00d344e1a56a9992a61be71b335a",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "ref": "release-26.11",
+        "repo": "home-manager",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798581118,
+        "narHash": "sha256-HUlJO1f6g2SM61ZcxAQGsaF/1HEI5Q/WhnJ4q3kqBf4=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "98f27b1973ce7c64b52ef5279b443ac8ce8a93b1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "docker-completion": "docker-completion",
+        "f-sy-h": "f-sy-h",
+        "home-manager": "home-manager",
+        "nixpkgs": "nixpkgs",
+        "tmux-man": "tmux-man",
+        "zabrze": "zabrze",
+        "zsh-ask-llm": "zsh-ask-llm"
+      }
+    },
+    "tmux-man": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1443771003,
+        "narHash": "sha256-QD3/SlziauN7ERdGWKjEp0Q97oXGtvzsHPbgyndiTbA=",
+        "owner": "knakayama",
+        "repo": "tmux-man",
+        "rev": "acfde12eb182fda4a320dfd0b3918d77d9cd6cfa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "knakayama",
+        "repo": "tmux-man",
+        "type": "github"
+      }
+    },
+    "zabrze": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1769225367,
+        "narHash": "sha256-XhD3KRsZXaYmFAfjwbm8KxxDodoROUlPH35Q8pMrC1o=",
+        "owner": "Ryooooooga",
+        "repo": "zabrze",
+        "rev": "7bf5795f6d8bbca0969773809b1868332c3b2cfc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Ryooooooga",
+        "ref": "v0.7.2",
+        "repo": "zabrze",
+        "type": "github"
+      }
+    },
+    "zsh-ask-llm": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796177300,
+        "narHash": "sha256-F2lrS1bf1ocIMXej7eF26kzsVESE0DzAx3ZxCOe4h4E=",
+        "owner": "m5d215",
+        "repo": "zsh-ask-llm",
+        "rev": "1ba8b4b3b29216734190eaed3557c2bc029bf00d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "m5d215",
+        "repo": "zsh-ask-llm",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
