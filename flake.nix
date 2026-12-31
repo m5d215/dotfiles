@@ -94,7 +94,7 @@
                             text = ''
                                 host=''${1:?usage: switch <host> [home-manager options]}
                                 shift
-                                exec home-manager switch --impure --flake "${self}#$host" "$@"
+                                exec home-manager switch --impure --flake "path:${self}#$host" "$@"
                             '';
                         }
                     );
