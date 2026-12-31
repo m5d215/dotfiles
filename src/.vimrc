@@ -62,17 +62,8 @@ set mouse=a
 " Powerline
 let g:airline_powerline_fonts = 1
 
-if isdirectory(expand('~/.vim/pack/nix'))
-    " Nix provides the plugins as native packages. plug#end() would do this:
-    filetype plugin indent on
-else
-    call plug#begin('~/.vim/plugged')
-
-    Plug 'kristijanhusak/vim-hybrid-material', {'do': 'cp -a colors ~/.vim/'}
-    Plug 'vim-airline/vim-airline'
-
-    call plug#end()
-endif
+" Plugins are native packages in ~/.vim/pack/nix, provided by Home Manager
+filetype plugin indent on
 
 " Key bindings
 inoremap <silent> jj <ESC>
