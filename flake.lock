@@ -20,16 +20,16 @@
     "claude-statusline": {
       "flake": false,
       "locked": {
-        "lastModified": 1786615101,
-        "narHash": "sha256-3WJ26WZ0aocTAy1qACK2MRqCzFji0K6njNGQEV8GGuE=",
+        "lastModified": 1798720080,
+        "narHash": "sha256-wVf5IAvwG0ksH6j07Ljp2yR8YNNnaOhC1UXePKsN6fI=",
         "owner": "m5d215",
         "repo": "claude-statusline",
-        "rev": "a131ac4e21b7fb6de2b1c023c0fe50f37536f647",
+        "rev": "801149adc1305da880e1420e076addff73e6e8d6",
         "type": "github"
       },
       "original": {
         "owner": "m5d215",
-        "ref": "v0.8.0",
+        "ref": "v0.9.0",
         "repo": "claude-statusline",
         "type": "github"
       }

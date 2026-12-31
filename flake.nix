@@ -44,7 +44,7 @@
             flake = false;
         };
         claude-statusline = {
-            url = "github:m5d215/claude-statusline/v0.8.0";
+            url = "github:m5d215/claude-statusline/v0.9.0";
             flake = false;
         };
         git-foreach = {
