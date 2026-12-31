@@ -1,8 +1,11 @@
-{ pkgs, ... }:
+{ pkgs, dotfilesInputs, ... }:
+let
+    unstable = dotfilesInputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+in
 {
-    # Tools that the files in src/ call. The ones that the zsh setup is built
-    # around are in zsh.nix.
+    # The tools that the zsh setup is built around are in zsh.nix.
     home.packages = [
+        # Called by the files in src/.
         pkgs.direnv
         pkgs.eza
         pkgs.gh
@@ -11,11 +14,32 @@
         pkgs.nkf
         pkgs.tmux
 
-        # Only under the g-prefixed names, so that they do not shadow the macOS ones.
+        # GNU tools under the names that Homebrew gives them: g-prefixed where
+        # macOS has its own version, and plain otherwise.
         pkgs.coreutils-prefixed
-        (pkgs.runCommandLocal "gsed" { } ''
+        (pkgs.runCommandLocal "gnu-tools" { } ''
             mkdir -p $out/bin
             ln -s ${pkgs.gnused}/bin/sed $out/bin/gsed
+            for name in b2sum base32 basenc factor hostid nproc numfmt pinky ptx shred shuf tac; do
+                ln -s ${pkgs.coreutils}/bin/$name $out/bin/$name
+            done
         '')
+
+        pkgs.colima
+        pkgs.dos2unix
+        pkgs.elan
+        pkgs.jaq
+        pkgs.markdownlint-cli2
+        pkgs.shellcheck
+        pkgs.swiftlint
+
+        unstable.bun
+        unstable.docker-client
+        unstable.docker-compose
+        unstable.go
+        unstable.m1ddc
+        unstable.mise
+        unstable.pnpm
+        unstable.uv
     ];
 }

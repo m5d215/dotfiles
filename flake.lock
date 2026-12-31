@@ -65,12 +65,29 @@
         "type": "github"
       }
     },
+    "nixpkgs-unstable": {
+      "locked": {
+        "lastModified": 1798613536,
+        "narHash": "sha256-rI7bDbY2rfK1YowuoHYtnbwXe7WD2nwa+HBCUgoArbw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c844c734907996d0ba3628f9b4815934b41e6248",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "docker-completion": "docker-completion",
         "f-sy-h": "f-sy-h",
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-unstable": "nixpkgs-unstable",
         "tmux-man": "tmux-man",
         "zabrze": "zabrze",
         "zsh-ask-llm": "zsh-ask-llm"
