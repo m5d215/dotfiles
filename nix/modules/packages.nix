@@ -39,7 +39,6 @@ in
         unstable.docker-compose
         unstable.go
         unstable.m1ddc
-        unstable.mise
         unstable.pnpm
         unstable.uv
 
