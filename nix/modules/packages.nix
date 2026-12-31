@@ -48,5 +48,10 @@ in
         own.git-foreach
         own.jq-jit
         own.markdown-browser
+
+        # The fonts that ghostty and the editor are set to.
+        pkgs.nerd-fonts.fira-code
+        pkgs.udev-gothic
+        pkgs.udev-gothic-nf
     ];
 }
