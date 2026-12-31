@@ -1,0 +1,75 @@
+{
+  "title": "英かな (右Opt=かな / 左Opt=英数) + CapsLock→Control",
+  "rules": [
+    {
+      "description": "右Option 単独押しで「かな」(併用時は通常の右Option)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "right_option",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [{ "key_code": "right_option", "lazy": true }],
+          "to_if_alone": [{ "key_code": "japanese_kana" }]
+        }
+      ]
+    },
+    {
+      "description": "左Option 単独押しで「英数」(併用時は通常の左Option)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "left_option",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [{ "key_code": "left_option", "lazy": true }],
+          "to_if_alone": [{ "key_code": "japanese_eisuu" }]
+        }
+      ]
+    },
+    {
+      "description": "CapsLock → Control",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "caps_lock",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [{ "key_code": "left_control" }]
+        }
+      ]
+    },
+    {
+      "description": "内蔵キーボード限定: 左Cmd単独=英数 / 右Cmd単独=かな (併用時は通常のCmd)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "left_command",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [{ "key_code": "left_command", "lazy": true }],
+          "to_if_alone": [{ "key_code": "japanese_eisuu" }],
+          "conditions": [
+            { "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }
+          ]
+        },
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "right_command",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [{ "key_code": "right_command", "lazy": true }],
+          "to_if_alone": [{ "key_code": "japanese_kana" }],
+          "conditions": [
+            { "type": "device_if", "identifiers": [{ "is_built_in_keyboard": true }] }
+          ]
+        }
+      ]
+    }
+  ]
+}

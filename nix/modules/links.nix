@@ -17,6 +17,7 @@ in
         ".config/direnv"
         ".config/ghostty"
         ".config/git"
+        ".config/karabiner"
         ".config/markdown-browser"
         ".config/zabrze"
         ".zsh/functions"
