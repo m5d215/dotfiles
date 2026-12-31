@@ -41,9 +41,6 @@
         let
             inherit (nixpkgs) lib;
 
-            systems = [ "aarch64-darwin" "aarch64-linux" "x86_64-linux" ];
-            forAllSystems = f: lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
-
             # This repository is public, so the user name and home directory are read
             # from the environment instead of being written down. Needs --impure.
             env =
@@ -81,24 +78,5 @@
             homeConfigurations = lib.mapAttrs' (
                 file: _: lib.nameValuePair (lib.removeSuffix ".nix" file) (mkHost (./hosts + "/${file}"))
             ) (lib.filterAttrs (file: _: lib.hasSuffix ".nix" file) (builtins.readDir ./hosts));
-
-            # nix run .#switch -- <host> [home-manager options]
-            apps = forAllSystems (pkgs: {
-                switch = {
-                    type = "app";
-                    meta.description = "Activate the Home Manager configuration of a host";
-                    program = lib.getExe (
-                        pkgs.writeShellApplication {
-                            name = "switch";
-                            runtimeInputs = [ home-manager.packages.${pkgs.stdenv.hostPlatform.system}.default ];
-                            text = ''
-                                host=''${1:?usage: switch <host> [home-manager options]}
-                                shift
-                                exec home-manager switch --impure --flake "path:${self}#$host" "$@"
-                            '';
-                        }
-                    );
-                };
-            });
         };
 }
