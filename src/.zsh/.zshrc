@@ -36,7 +36,15 @@ if command -v pokemonsay >/dev/null; then
     }
 fi
 
-# ZI
+# tools and plugins: Nix if it is set up, otherwise ZI
+if [ -r ~/.config/dotfiles/env.zsh ]; then
+
+source ~/.config/dotfiles/env.zsh
+path+=(~/bin)
+eval "$(zabrze init --bind-keys)"
+
+else
+
 typeset -A ZI
 ZI[BIN_DIR]=~/.zi/bin
 
@@ -87,6 +95,8 @@ zi snippet https://github.com/docker/cli/blob/master/contrib/completion/zsh/_doc
 zi from'gh-r' as'command' blockf light-mode for \
     atload'eval "$(zabrze init --bind-keys)"' \
     Ryooooooga/zabrze
+
+fi
 
 # powerline
 if command -v powerline-go >/dev/null; then
@@ -170,6 +180,14 @@ bindkey '^e^r' replace-command
 bindkey '^e^l' ls-now
 bindkey '^|' unpipe
 bindkey '^e^i' toggle-history-ignore
+
+# plugins: after the key bindings, whose widgets they wrap, and before the
+# aliases, which would otherwise expand inside them
+if [ -r ~/.config/dotfiles/plugins.zsh ]; then
+    autoload -Uz compinit
+    compinit
+    source ~/.config/dotfiles/plugins.zsh
+fi
 
 # aliases
 alias grep='grep --color=auto'

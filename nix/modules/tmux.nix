@@ -4,7 +4,9 @@ let
         pkgs.tmuxPlugins.tmux-thumbs
         (pkgs.callPackage ../pkgs/tmux-man.nix { src = dotfilesInputs.tmux-man; })
         pkgs.tmuxPlugins.pain-control
-        pkgs.tmuxPlugins.sensible
+        # On macOS nixpkgs hardcodes reattach-to-user-namespace, which makes the
+        # plugin override default-command.
+        (pkgs.tmuxPlugins.sensible.overrideAttrs { postInstall = ""; })
     ];
 in
 {
